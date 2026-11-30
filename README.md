@@ -21,9 +21,3 @@ See my [homepage](https://neotheonevd.github.io/) for research summaries and pro
 Outside research, I enjoy basketball, films and anime. Favorites include *Chungking Express*, *Attack on Titan* and *JoJo’s Bizarre Adventure, Part 7: Steel Ball Run*.
 
 *Build the idea. Let the evidence speak.*
-
----
-
-# Sichen Shao
-
-[English homepage](https://neotheonevd.github.io/) · [中文主页](https://neotheonevd.github.io/zh/)
